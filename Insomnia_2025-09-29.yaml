@@ -1,0 +1,72 @@
+type: collection.insomnia.rest/5.0
+name: API CHUVA
+meta:
+  id: wrk_b239f3187a5e4d6a837f705249ccbec6
+  created: 1759182624672
+  modified: 1759182624672
+  description: ""
+collection:
+  - url: http://localhost:3000/chuva
+    name: New Request
+    meta:
+      id: req_21d940f08fd84825ad760bfaa316bebf
+      created: 1759182652240
+      modified: 1759182884786
+      isPrivate: false
+      description: ""
+      sortKey: -1759182652240
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "bairro": "pirambu",
+            "nivelChuva": 95
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/previsao/pirambu
+    name: New Request
+    meta:
+      id: req_00d06df88eb84c8595f4932dd4008b43
+      created: 1759182913587
+      modified: 1759182954608
+      isPrivate: false
+      description: ""
+      sortKey: -1759182913587
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_32bb92784e2f1d9d5bf18b4bce53b52327292c87
+    created: 1759182624675
+    modified: 1759182624675
+environments:
+  name: Base Environment
+  meta:
+    id: env_32bb92784e2f1d9d5bf18b4bce53b52327292c87
+    created: 1759182624674
+    modified: 1759182624674
+    isPrivate: false
